@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pt6_Ferre_Roger</string>
+    <string name="main_title">Selecciona una Lliga</string>
+    <string name="settings_title">Configuració</string>
+    <string name="settings">Configuració</string>
+    
+    <string name="liga_spain">LaLiga (Espanya)</string>
+    <string name="liga_england">Premier League (Anglaterra)</string>
+    <string name="liga_italy">Serie A (Itàlia)</string>
+    <string name="liga_germany">Bundesliga (Alemanya)</string>
+    <string name="liga_france">Ligue 1 (França)</string>
+    
+    <string name="pref_base_url">URL Base</string>
+    <string name="pref_base_url_key">base_url</string>
+    <string name="pref_base_url_default">https://www.vidalibarraquer.net/android/sports/</string>
+    <string name="pref_base_url_summary">URL base per obtenir les dades JSON</string>
+    
+    <string name="error_no_internet">No hi ha connexió a Internet</string>
+    <string name="error_loading_data">Error carregant les dades</string>
+    <string name="error_parsing_json">Error processant les dades</string>
+    <string name="checking_internet">Comprovant connexió…</string>
+    
+    <string name="team_titles">Títols:</string>
+    <string name="team_stadium">Estadi:</string>
+    <string name="team_shield">Escut:</string>
+</resources>

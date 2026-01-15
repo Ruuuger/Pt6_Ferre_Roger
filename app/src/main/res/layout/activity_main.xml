@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/tvTitle"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:text="@string/main_title"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:layout_marginBottom="24dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <ScrollView
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitle"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <ImageView
+                android:id="@+id/imgSpain"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/liga_spain"
+                android:background="?attr/selectableItemBackground"
+                android:src="@drawable/ic_launcher_foreground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/liga_spain"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/imgEngland"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/liga_england"
+                android:background="?attr/selectableItemBackground"
+                android:src="@drawable/ic_launcher_foreground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/liga_england"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/imgItaly"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/liga_italy"
+                android:background="?attr/selectableItemBackground"
+                android:src="@drawable/ic_launcher_foreground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/liga_italy"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/imgGermany"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/liga_germany"
+                android:background="?attr/selectableItemBackground"
+                android:src="@drawable/ic_launcher_foreground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/liga_germany"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+            <ImageView
+                android:id="@+id/imgFrance"
+                android:layout_width="200dp"
+                android:layout_height="150dp"
+                android:layout_margin="8dp"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/liga_france"
+                android:background="?attr/selectableItemBackground"
+                android:src="@drawable/ic_launcher_foreground"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/liga_france"
+                android:textSize="16sp"
+                android:layout_marginBottom="16dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

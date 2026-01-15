@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <EditTextPreference
+        android:key="@string/pref_base_url_key"
+        android:title="@string/pref_base_url"
+        android:summary="@string/pref_base_url_summary"
+        android:defaultValue="@string/pref_base_url_default"
+        android:dialogTitle="@string/pref_base_url"
+        app:useSimpleSummaryProvider="true" />
+
+</PreferenceScreen>
